@@ -1,0 +1,213 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.navbar {
+  background-color: rgba(0, 0, 0, 0.8);
+  z-index: 1030;
+  position: fixed;
+  width: 100%;
+  top: 0;
+}
+
+.navbar-brand, .navbar-nav .nav-link {
+  color: white !important;
+}
+
+.content-wrapper {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  background-image: url('./blurred-gym-machines.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  padding-top: 76px; /* Adjusted to account for fixed navbar */
+  min-height: calc(100vh - 76px); /* Ensure it takes up the full viewport height minus navbar */
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  flex-grow: 1;
+  width: 100%;
+}
+
+.section {
+  margin-bottom: 4rem; /* Increased spacing between sections */
+  width: 100%;
+}
+
+.intro-section {
+  text-align: center;
+  padding: 4rem 0; /* Increased padding */
+}
+
+.card {
+  background-color: rgba(255, 255, 255, 0.9);
+  border: none;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+  color: #333;
+  height: 100%; /* Ensure all cards have the same height */
+}
+
+.card h5 {
+  color: #f06c00;
+  margin-bottom: 1rem; /* Added space below card titles */
+}
+
+.card-container {
+  margin-top: 2rem;
+}
+
+.intro-section h1 {
+  font-size: 3.5rem; /* Increased font size */
+  margin-bottom: 1.5rem; /* Increased spacing */
+}
+
+.intro-section p {
+  font-size: 1.4rem; /* Increased font size */
+  margin-bottom: 2.5rem; /* Increased spacing */
+}
+
+.btn-start-quiz {
+  background-color: #f06c00;
+  color: white;
+  padding: 12px 24px; /* Increased button size */
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  text-transform: uppercase;
+}
+
+.btn-start-quiz:hover {
+  background-color: #e55a00;
+}
+
+.testimonial-section {
+  background-color: transparent;
+  padding: 4rem 0; /* Increased padding */
+  border-radius: 10px;
+}
+
+.testimonial {
+  font-size: 1.1rem; /* Increased font size */
+  line-height: 1.8; /* Increased line height */
+  color: white;
+  background-color: rgba(0, 0, 0, 0.7);
+  padding: 2rem; /* Increased padding */
+  border-radius: 10px;
+  margin-bottom: 2rem; /* Added space below testimonial */
+}
+
+.testimonial strong {
+  font-size: 1rem;
+  color: #f06c00;
+}
+
+.testimonial-section h2 {
+  color: #f06c00;
+  font-size: 2.5rem; /* Increased font size */
+  margin-bottom: 1.5rem; /* Increased spacing */
+}
+
+ul {
+  padding-left: 1.5rem;
+}
+
+ul li {
+  margin-bottom: 1rem; /* Increased spacing between list items */
+  color: white;
+  font-size: 1.1rem; /* Increased font size */
+}
+
+.footer {
+  background-color: #343a40;
+  color: white;
+  padding: 4rem 0; /* Increased padding */
+}
+
+.footer h5 {
+  color: #ffc107;
+  font-size: 1.3rem; /* Increased font size */
+  margin-bottom: 1.5rem; /* Increased spacing */
+}
+
+.footer a {
+  color: white;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  color: #ffc107;
+}
+
+.social-icons a {
+  font-size: 1.8rem; /* Increased icon size */
+  margin-right: 1.5rem; /* Increased spacing between icons */
+}
+
+.btn-login {
+  background-color: transparent;
+  border: 1px solid white;
+  color: white;
+}
+
+.btn-login:hover {
+  background-color: white;
+  color: black;
+}
+
+.btn-signup {
+  background-color: #f06c00;
+  border: 1px solid #f06c00;
+  color: white;
+}
+
+.btn-signup:hover {
+  background-color: #e55a00;
+  border-color: #e55a00;
+}
+
+.btn-become-member {
+  background-color: #28a745;
+  border: 1px solid #28a745;
+  color: white;
+}
+
+.btn-become-member:hover {
+  background-color: #218838;
+  border-color: #1e7e34;
+}
+
+.btn-start-quiz:disabled {
+  background-color: #6c757d;
+  cursor: not-allowed;
+}
+
+.btn-start-quiz:disabled:hover::after {
+  content: attr(title);
+  position: absolute;
+  background-color: rgba(0, 0, 0, 0.8);
+  color: white;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 14px;
+  white-space: nowrap;
+  z-index: 1;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+}
